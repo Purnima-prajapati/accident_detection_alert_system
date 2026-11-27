@@ -1,5 +1,4 @@
 #  Accident Detection System
-### MSc Computer Science Project
 
 A full-stack accident detection application powered by YOLOv8, with automated Telegram alerts, hospital mapping, SQLite logging, and a multi-user admin panel.
 
@@ -119,7 +118,7 @@ Audit trail of every action performed by every operator (login, detection runs, 
 
 ---
 
-## 🎓 MSc Project Notes
+## Notes
 
 - All accident records are soft-deleted by default (archived, not destroyed) — recoverable
 - Full audit trail via the Activity Log tab
