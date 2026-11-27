@@ -1,0 +1,11 @@
+accidents.db
+best.pt
+*.pyc
+__pycache__/
+accident_logs/
+accident_screenshots/
+accident_clips/
+.env
+*.mp4
+*.avi
+*.mov
